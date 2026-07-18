@@ -7,6 +7,7 @@ Rails.application.routes.draw do
 
   resources :patients, only: [:index]
   get "reports/search", to: "reports#search"
+  get "reports/stats/:report_type", to: "report_stats#show"
 
   # Defines the root path route ("/")
   # root "posts#index"
